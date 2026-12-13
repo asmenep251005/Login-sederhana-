@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pretty Sayuran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🥬 Pretty Sayuran</h1>
+    <p>Belanja Sayuran Segar!</p>
+
+    <div id="loginBox">
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="daftar()">Daftar</button>
+        <button onclick="login()">Login</button>
+
+        <p id="pesan"></p>
+    </div>
+
+    <div id="home" style="display:none">
+        <h2 id="welcome"></h2>
+        <p>Selamat Berbelanja Sayuran!</p>
+
+        <button onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
