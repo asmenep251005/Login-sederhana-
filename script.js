@@ -1,31 +1,36 @@
 
 function daftar() {
-    let user = username.value;
-    let pass = password.value;
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
 
     localStorage.setItem("username", user);
     localStorage.setItem("password", pass);
 
-    pesan.innerHTML = "Pendaftaran berhasil!";
+    document.getElementById("pesan").innerHTML =
+    "Pendaftaran berhasil!";
 }
 
 function login() {
-    let user = username.value;
-    let pass = password.value;
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
 
     if (
         user === localStorage.getItem("username") &&
-        pass === localStorage.getItem("password")
+        pass === localStorage.getItem("password") &&
+        user !== ""
     ) {
-        loginBox.style.display = "none";
-        home.style.display = "block";
-        welcome.innerHTML = "Selamat Datang " + user;
+        document.getElementById("loginBox").style.display = "none";
+        document.getElementById("home").style.display = "block";
+
+        document.getElementById("welcome").innerHTML =
+        "Selamat Datang, " + user;
     } else {
-        pesan.innerHTML = "Username atau Password salah!";
+        document.getElementById("pesan").innerHTML =
+        "Username atau password salah!";
     }
 }
 
 function logout() {
-    home.style.display = "none";
-    loginBox.style.display = "block";
+    document.getElementById("loginBox").style.display = "block";
+    document.getElementById("home").style.display = "none";
 }
